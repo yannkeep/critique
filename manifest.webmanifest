@@ -1,0 +1,16 @@
+{
+  "name": "CRITIQUE — Point de bascule",
+  "short_name": "CRITIQUE",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#09100e",
+  "theme_color": "#09100e",
+  "lang": "fr-BE",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
